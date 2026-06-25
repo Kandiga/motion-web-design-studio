@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>The Studio Journey — Everything Learned · Motion Web Design Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%230c0f12'/%3E%3Cpath d='M14 5a9 9 0 1 0 0 18z' fill='%23e0ad66'/%3E%3Ccircle cx='14' cy='14' r='9' fill='none' stroke='%23e0ad66' stroke-width='1.4'/%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<a class="skip" href="#main">skip</a>
+<div class="layout">
+<aside class="sidebar">
+  <a class="brand" href="index.html">◑ Motion Web Design Studio</a>
+  <input id="q" class="search" type="search" placeholder="Search the wiki…" autocomplete="off"/>
+  <div id="results" class="results" hidden></div>
+  <a class="tagslink" href="tags.html">▤ Browse by tag</a>
+  <nav class="nav"><div class="nav-group"><span class="nav-label">Home</span><a href="index.html">Motion Web Design Studio — Wiki Home</a></div><div class="nav-group"><span class="nav-label">Principles</span><a href="animated-hero-techniques.html">Animated Hero Techniques (AI-assisted build)</a><a href="flyer-and-poster-design.html">Flyer & Poster Design</a><a href="focal-points-and-hierarchy.html">Focal Points & Hierarchy</a><a href="genre-defining-visual-language.html">Genre-Defining Visual Language</a><a href="identity-systems.html">Identity Systems (not isolated logos)</a><a href="layout-and-grids.html">Layout & Grids</a><a href="message-context-purpose.html">Message, Context & Purpose</a><a href="optical-illusion-and-big-idea.html">Optical Illusion & the "Big Idea</a><a href="repetition-and-rhythm.html">Repetition & Rhythm</a><a href="texture-and-materiality.html">Texture & Materiality</a><a href="visual-movement-and-structural-net.html">Visual Movement & the Structural Net</a><a href="white-space.html">White Space</a></div><div class="nav-group"><span class="nav-label">Directions</span><a href="design-directions-catalog.html">Design Directions Catalog (D1–D28)</a></div><div class="nav-group"><span class="nav-label">Motion</span><a href="motion-mechanics.html">Motion Mechanics (reusable recipes)</a></div><div class="nav-group"><span class="nav-label">Production</span><a href="image-prompt-formulas.html">Image Prompt Formulas (per design style)</a><a href="seedance-pipeline.html">Seedance 2.0 Video Pipeline</a></div><div class="nav-group"><span class="nav-label">Inspirations</span><a href="studio-journey.html">The Studio Journey — Everything Learned</a><a href="video-research.html">Video Research Log</a></div></nav>
+</aside>
+<main id="main" class="content" data-slug="studio-journey">
+  <h1>The Studio Journey — Everything Learned</h1>
+<p>A complete, ordered account of how this studio's knowledge was built — from the first session check to a published mega-skill — and the design philosophy distilled along the way. Read it as the narrative companion to the <a class="wikilink" href="index.html">wiki</a>: each part links to the page that carries the detail.</p>
+<hr/>
+<h2>Part 1 — Toolchain &amp; the production reality</h2>
+<p>The studio runs on <strong>React 18 + Vite + TypeScript + Tailwind</strong> with dependency-light motion, and on <strong>Higgsfield</strong> for AI media (connected via MCP). The video default is <strong><code>seedance_2_0</code>, <code>mode:fast</code>, <code>720p</code></strong>. The hard-won rule: <strong>both MCP and CLI bill credits</strong>; the "Enhanced Seedance 2.0 Fast (UNLIMITED)" tier is <strong>web-only</strong>. So: <strong>always <code>get_cost</code> preflight + explicit approval</strong>, and for zero-credit clips, generate on the website and integrate the file. Full rules: <a class="wikilink" href="seedance-pipeline.html">seedance-pipeline</a>.</p>
+<h2>Part 2 — A vocabulary of looks: the 28 directions</h2>
+<p>We reverse-engineered two batches of MotionSites sections into a reusable <strong>design-direction catalog</strong> (<a class="wikilink" href="design-directions-catalog.html">design-directions-catalog</a>, D1–D28) with a <em>request → direction</em> selector: heroes (D8/D13), bento (D1), glass features (D15), pricing (D10), forms (D14/D16), testimonials (D17), diagrams (D18), services (D19), stats (D20), FAQ (D21), dashboards (D22/D25), marquee (D26), benefits (D27), demos (D28), footers (D5/D9), and more. A full page is a <strong>blend</strong> of directions.</p>
+<h2>Part 3 — A vocabulary of motion: 22 mechanics</h2>
+<p>Each direction is animated from a library of <strong>reduced-motion-safe</strong> recipes (<a class="wikilink" href="motion-mechanics.html">motion-mechanics</a>): pointer trail/tilt/spotlight, scroll parallax, ghost-wordmark, Ken Burns, sticky stacks, SVG line-draw, accordion, orbit, count-up, marquee, mask-wipe, demo state machines, and the 3D-orbit hero stack. Discipline: easing <code>cubic-bezier(.22,1,.36,1)</code>, mutate refs in rAF, DPR-cap canvases.</p>
+<h2>Part 4 — Producing media + the first real build</h2>
+<p>We learned to write <strong>image prompts</strong> (<a class="wikilink" href="image-prompt-formulas.html">image-prompt-formulas</a>) that leave clean negative space for live RTL copy, then <strong>animate the still</strong> with Seedance. The proof: a premium <strong>AI-mentorship landing</strong> — a Seedance-animated hero (woman + glowing AI orb), the 8-step offer as a glass journey, count-up stats, an early-access card, and a closing CTA — built RTL, browser-verified (0 console errors), and <strong>deployed live to Vercel</strong>. Lesson: <em>live text always; never bake copy into media.</em></p>
+<h2>Part 5 — The design principles (from 7 studied sources)</h2>
+<p>Seven design videos were analyzed (frames + transcript) and distilled into principles:</p>
+<ul><li><strong>Layout is eye-control</strong>, not tidiness — <a class="wikilink" href="layout-and-grids.html">layout-and-grids</a> (pick a grid for the medium).</li><li><strong>One focal point</strong> is the entry to the journey — <a class="wikilink" href="focal-points-and-hierarchy.html">focal-points-and-hierarchy</a>.</li><li><strong>White space is a tool</strong> — macro/micro, passive/active — <a class="wikilink" href="white-space.html">white-space</a>.</li><li><strong>Repetition binds</strong> a page into one composition — <a class="wikilink" href="repetition-and-rhythm.html">repetition-and-rhythm</a>.</li><li><strong>Message → context → purpose</strong> govern the layout — <a class="wikilink" href="message-context-purpose.html">message-context-purpose</a>.</li><li><strong>Visual movement &amp; Arnheim's structural net</strong> route the eye — <a class="wikilink" href="visual-movement-and-structural-net.html">visual-movement-and-structural-net</a>.</li><li><strong>Material realism</strong> beats effects — texture micro/macro, overlay, ink-bleed — <a class="wikilink" href="texture-and-materiality.html">texture-and-materiality</a>.</li><li><strong>One "big idea" metaphor</strong> per section; "look again" reveals — <a class="wikilink" href="optical-illusion-and-big-idea.html">optical-illusion-and-big-idea</a>.</li><li><strong>Design systems, not isolated logos</strong> — one grammar everywhere — <a class="wikilink" href="identity-systems.html">identity-systems</a>.</li><li><strong>Genre-defining visual language</strong> — a recognizable system per client — <a class="wikilink" href="genre-defining-visual-language.html">genre-defining-visual-language</a>.</li><li><strong>Animated-hero craft</strong> — 3D orbit, billboarding, cursor spotlight, seamless loops, luxury</li></ul>
+<p>loading — <a class="wikilink" href="animated-hero-techniques.html">animated-hero-techniques</a>.</p>
+<p>Full source log: <a class="wikilink" href="video-research.html">video-research</a>.</p>
+<h2>Part 6 — The synthesis (one philosophy)</h2>
+<p>Everything converges on a single working belief:</p>
+<blockquote><strong>Design a recognizable system, lead the eye with one idea and active space, make it feel material, move it with purpose, keep the text alive, and verify it in a real browser.</strong></blockquote>
+<p>Premium is not loud — it is <em>curation, contrast, concept clarity, and restraint</em>. Effects serve the idea; the idea never serves the effects.</p>
+<h2>Part 7 — Applying it to flyers &amp; posters</h2>
+<p>The same system produces <strong>flyers and posters</strong>: a single big-idea metaphor, a dominant focal point, disciplined hierarchy and white space, material texture, and a genre-defining palette/type system. Two production modes — <strong>deterministic HTML/SVG/CSS</strong> (live, editable, perfect text) for text-heavy flyers, and <strong>single-image generation</strong> (GPT Image 2) for concept posters. See <a class="wikilink" href="flyer-and-poster-design.html">flyer-and-poster-design</a>.</p>
+<h2>Part 8 — The system itself</h2>
+<p>All of this is captured as a <strong>mega-skill + wiki engine</strong> (this repo): markdown knowledge in <code>wiki/</code>, a dependency-free Node engine in <code>engine/</code> (static site + search + backlink graph), and a <a class="wikilink" href="index.html">SKILL</a> that queries it (<code>node engine/search.mjs "&lt;topic&gt;"</code>). New inspiration → add a <code>wiki/*.md</code> page → <code>npm run build</code> → publish. The knowledge grows; the entry point stays stable.</p>
+<h2>Connects to</h2>
+<p><a class="wikilink" href="index.html">index</a> · <a class="wikilink" href="design-directions-catalog.html">design-directions-catalog</a> · <a class="wikilink" href="motion-mechanics.html">motion-mechanics</a> · <a class="wikilink" href="flyer-and-poster-design.html">flyer-and-poster-design</a> · <a class="wikilink" href="video-research.html">video-research</a></p>
+  <section class="backlinks"><h3>Linked from</h3><a href="index.html">Motion Web Design Studio — Wiki Home</a></section>
+</main>
+</div>
+<script src="search-index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

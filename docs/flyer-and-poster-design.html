@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Flyer & Poster Design · Motion Web Design Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%230c0f12'/%3E%3Cpath d='M14 5a9 9 0 1 0 0 18z' fill='%23e0ad66'/%3E%3Ccircle cx='14' cy='14' r='9' fill='none' stroke='%23e0ad66' stroke-width='1.4'/%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<a class="skip" href="#main">skip</a>
+<div class="layout">
+<aside class="sidebar">
+  <a class="brand" href="index.html">◑ Motion Web Design Studio</a>
+  <input id="q" class="search" type="search" placeholder="Search the wiki…" autocomplete="off"/>
+  <div id="results" class="results" hidden></div>
+  <a class="tagslink" href="tags.html">▤ Browse by tag</a>
+  <nav class="nav"><div class="nav-group"><span class="nav-label">Home</span><a href="index.html">Motion Web Design Studio — Wiki Home</a></div><div class="nav-group"><span class="nav-label">Principles</span><a href="animated-hero-techniques.html">Animated Hero Techniques (AI-assisted build)</a><a href="flyer-and-poster-design.html">Flyer & Poster Design</a><a href="focal-points-and-hierarchy.html">Focal Points & Hierarchy</a><a href="genre-defining-visual-language.html">Genre-Defining Visual Language</a><a href="identity-systems.html">Identity Systems (not isolated logos)</a><a href="layout-and-grids.html">Layout & Grids</a><a href="message-context-purpose.html">Message, Context & Purpose</a><a href="optical-illusion-and-big-idea.html">Optical Illusion & the "Big Idea</a><a href="repetition-and-rhythm.html">Repetition & Rhythm</a><a href="texture-and-materiality.html">Texture & Materiality</a><a href="visual-movement-and-structural-net.html">Visual Movement & the Structural Net</a><a href="white-space.html">White Space</a></div><div class="nav-group"><span class="nav-label">Directions</span><a href="design-directions-catalog.html">Design Directions Catalog (D1–D28)</a></div><div class="nav-group"><span class="nav-label">Motion</span><a href="motion-mechanics.html">Motion Mechanics (reusable recipes)</a></div><div class="nav-group"><span class="nav-label">Production</span><a href="image-prompt-formulas.html">Image Prompt Formulas (per design style)</a><a href="seedance-pipeline.html">Seedance 2.0 Video Pipeline</a></div><div class="nav-group"><span class="nav-label">Inspirations</span><a href="studio-journey.html">The Studio Journey — Everything Learned</a><a href="video-research.html">Video Research Log</a></div></nav>
+</aside>
+<main id="main" class="content" data-slug="flyer-and-poster-design">
+  <h1>Flyer &amp; Poster Design</h1>
+<p>How the studio's whole design system collapses onto a <strong>single frame</strong> — a flyer or poster. Two production modes, one philosophy: <em>one big idea, one focal point, disciplined hierarchy, material feel, a genre-defining system — and live, perfect text.</em></p>
+<h2>Two production modes</h2>
+<ul><li><strong>Deterministic flyer (HTML/SVG/CSS)</strong> — for <strong>text-heavy</strong> flyers (Hebrew/RTL, prices, dates,</li></ul>
+<p>bullet offers). Typeset text in code so it is razor-sharp, editable, and never garbled. Generate only the <em>supporting</em> hero/texture/asset via AI. <strong>This is the default for real client flyers.</strong></p>
+<ul><li><strong>Generated poster (single image, GPT Image 2)</strong> — for a <strong>concept poster</strong> where the whole frame</li></ul>
+<p>is one art-directed image. Best when text is minimal/English; image models still mangle Hebrew, so keep on-image text short or overlay live text afterward.</p>
+<h2>Composition rules (apply every time)</h2>
+<ol><li><strong>One big idea</strong> (<a class="wikilink" href="optical-illusion-and-big-idea.html">optical-illusion-and-big-idea</a>) — a single visual metaphor carries the</li></ol>
+<p>message. For an AI course: a mind/spark/neural-bloom, a key, a doorway, a brain-to-circuit.</p>
+<ol><li><strong>Dominant focal point</strong> (<a class="wikilink" href="focal-points-and-hierarchy.html">focal-points-and-hierarchy</a>) — one hero element reads first; title,</li></ol>
+<p>subtitle, details, CTA descend in clear hierarchy.</p>
+<ol><li><strong>Active white space</strong> (<a class="wikilink" href="white-space.html">white-space</a>) — let the frame breathe; space leads the eye top → CTA.</li><li><strong>A grid</strong> (<a class="wikilink" href="layout-and-grids.html">layout-and-grids</a>) — even a poster sits on a column/modular grid; align everything;</li></ol>
+<p>break it once, on purpose, for tension (<a class="wikilink" href="visual-movement-and-structural-net.html">visual-movement-and-structural-net</a>).</p>
+<ol><li><strong>Repetition</strong> (<a class="wikilink" href="repetition-and-rhythm.html">repetition-and-rhythm</a>) — one accent color + one shape language unify the frame.</li><li><strong>Material feel</strong> (<a class="wikilink" href="texture-and-materiality.html">texture-and-materiality</a>) — paper/grain/ink-bleed overlay or rich gradient;</li></ol>
+<p>avoid flat generic AI gradients.</p>
+<ol><li><strong>A genre-defining system</strong> (<a class="wikilink" href="genre-defining-visual-language.html">genre-defining-visual-language</a> / <a class="wikilink" href="identity-systems.html">identity-systems</a>) — choose a</li></ol>
+<p>visual language (Swiss-minimal, Blue-Note editorial, surreal-cinematic, Tokyo-material) and commit the type + palette + motif to it.</p>
+<h2>Deterministic flyer build (HTML/SVG/CSS)</h2>
+<ul><li>A4 / poster aspect via a fixed-ratio container (<code>aspect-ratio</code> or fixed px at print DPI).</li><li>Type: a strong display face for the title + clean sans for body; tabular nums for prices/dates.</li><li>Layered depth: background (texture/gradient/AI hero) → scrim → content → accent shapes.</li><li>Live text for <strong>everything important</strong> (title, price, date, phone, CTA). RTL: <code>dir="rtl"</code>.</li><li>Export a clean PNG; QA for no clipped/hidden text, contrast, and alignment.</li></ul>
+<h2>GPT Image 2 poster prompt formula</h2>
+<blockquote><code>[medium: premium poster / editorial key art] of [one big-idea metaphor for the subject], [genre-defining style — e.g. Swiss minimalist / surreal cinematic / Bauhaus / risograph], [palette], [composition: dominant focal point + generous negative space + strong grid], [material: paper texture / ink / grain], dramatic lighting, high-contrast, art-directed, [short on-image text in English only, in quotes] — clean, premium, no clutter, [aspect].</code></blockquote>
+<p>Negative prompt: <code>messy text, gibberish letters, distorted hands, watermark, low-res, cheap clipart, busy background, oversaturated</code>.</p>
+<h2>Decision rule</h2>
+<p>Hebrew + lots of copy → <strong>deterministic HTML flyer</strong>. One striking English concept image → <strong>GPT Image 2 poster</strong>. When in doubt, deterministic for accuracy, generated for impact.</p>
+<h2>Connects to</h2>
+<p><a class="wikilink" href="optical-illusion-and-big-idea.html">optical-illusion-and-big-idea</a> · <a class="wikilink" href="focal-points-and-hierarchy.html">focal-points-and-hierarchy</a> · <a class="wikilink" href="texture-and-materiality.html">texture-and-materiality</a> · <a class="wikilink" href="image-prompt-formulas.html">image-prompt-formulas</a> · <a class="wikilink" href="genre-defining-visual-language.html">genre-defining-visual-language</a></p>
+  <section class="backlinks"><h3>Linked from</h3><a href="index.html">Motion Web Design Studio — Wiki Home</a><a href="studio-journey.html">The Studio Journey — Everything Learned</a></section>
+</main>
+</div>
+<script src="search-index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

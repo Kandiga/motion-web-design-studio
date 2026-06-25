@@ -26,6 +26,7 @@ Powered by the [wiki engine](../engine/) (search + static site + link graph). Qu
 - [[identity-systems]] — design one visual logic across every surface, not isolated logos.
 - [[genre-defining-visual-language]] — make a recognizable system per client/campaign.
 - [[animated-hero-techniques]] — 3D orbit heroes, billboarding, drag momentum, reveal transitions.
+- [[flyer-and-poster-design]] — one frame: big idea, hierarchy, material feel, HTML vs Image-2.
 
 ## Production playbook
 - [[design-directions-catalog]] — 28 ready blends (D1–D28): heroes, features, pricing, footers…
@@ -34,6 +35,7 @@ Powered by the [wiki engine](../engine/) (search + static site + link graph). Qu
 - [[image-prompt-formulas]] — per-style image prompts for GPT Image 2 / Higgsfield.
 
 ## Research
+- [[studio-journey]] — the full article: everything learned, in order, with links.
 - [[video-research]] — the analyzed inspiration videos and what each contributed.
 
 ## How to use (the harmony loop)

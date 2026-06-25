@@ -44,6 +44,15 @@ browse with `npm run serve`.
 - **Live text always** — never bake important copy into images or video.
 - **Right-size AI media** — seamless loops (same start/end frame), minimal motion, preflight cost.
 
+## Flyers & posters
+Same system, single frame (`wiki/principles/flyer-and-poster-design.md`):
+- **Text-heavy / Hebrew / RTL flyer → deterministic HTML/SVG/CSS** (live, perfect text); generate
+  only the supporting hero/texture via AI.
+- **Concept poster → single GPT Image 2 image** (`gpt_image_2`) with a big-idea metaphor + a
+  genre-defining style; keep on-image text short and English (image models mangle Hebrew). Preflight
+  `get_cost`, then generate.
+- Always: one big idea, one focal point, active white space, a grid, repetition, material texture.
+
 ## Output discipline
 Brief → build under a dedicated app dir → save media under `assets/<slug>/` → `REPORT.md` with
 prompts, media URLs, verification → real-browser QA. Keep Natanel's premium, cinematic, sellable

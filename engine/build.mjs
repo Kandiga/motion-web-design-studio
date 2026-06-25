@@ -55,6 +55,7 @@ function layout({ title, sectionsNav, contentHtml, backlinks, slug }) {
   <a class="brand" href="index.html">◑ Motion Web Design Studio</a>
   <input id="q" class="search" type="search" placeholder="Search the wiki…" autocomplete="off"/>
   <div id="results" class="results" hidden></div>
+  <a class="tagslink" href="tags.html">▤ Browse by tag</a>
   <nav class="nav">${sectionsNav}</nav>
 </aside>
 <main id="main" class="content" data-slug="${slug}">
@@ -138,6 +139,34 @@ async function main() {
     );
   }
 
+  // tags index page — group pages by tag (engine feature: browse by tag)
+  const tagMap = new Map();
+  for (const p of pages)
+    for (const t of p.tags) {
+      if (!tagMap.has(t)) tagMap.set(t, []);
+      tagMap.get(t).push(p);
+    }
+  const sortedTags = [...tagMap.keys()].sort();
+  const tagsBody =
+    `<h1>Browse by tag</h1><p>${sortedTags.length} tags across ${pages.length} pages.</p>` +
+    `<div class="tagcloud">${sortedTags
+      .map((t) => `<a href="#tag-${t}">${t} <span>${tagMap.get(t).length}</span></a>`)
+      .join("")}</div>` +
+    sortedTags
+      .map((t) => {
+        const links = tagMap
+          .get(t)
+          .sort((a, b) => a.title.localeCompare(b.title))
+          .map((p) => `<li><a href="${p.slug}.html">${p.title}</a> <em>${p.section}</em></li>`)
+          .join("");
+        return `<h2 id="tag-${t}">${t}</h2><ul class="taglist">${links}</ul>`;
+      })
+      .join("");
+  await writeFile(
+    join(DIST, "tags.html"),
+    layout({ title: "Tags", sectionsNav, contentHtml: tagsBody, backlinks: "", slug: "tags" })
+  );
+
   // search index (also as a .js global so file:// works without fetch/CORS)
   const index = pages.map((p) => ({
     slug: p.slug,
@@ -178,6 +207,9 @@ pre code{background:none;padding:0}blockquote{border-inline-start:3px solid var(
 table{border-collapse:collapse;width:100%;margin:1em 0;font-size:14px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:start}th{background:#0a0d10}
 hr{border:none;border-top:1px solid var(--line);margin:1.6em 0}.backlinks{margin-top:3em;border-top:1px solid var(--line);padding-top:1.2em}
 .backlinks h3{margin:0 0 .6em}.backlinks a{display:inline-block;margin:0 8px 8px 0;padding:5px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:13px}
+.tagslink{display:block;margin:2px 0 6px;padding:5px 8px;border-radius:7px;text-decoration:none;color:var(--gold);font-size:13px;border:1px solid var(--line)}.tagslink:hover{background:#0a0d10}
+.tagcloud{display:flex;flex-wrap:wrap;gap:8px;margin:1em 0 2em}.tagcloud a{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:13px}.tagcloud a span{color:var(--mut);font-size:11px}.tagcloud a:hover{border-color:var(--gold)}
+ul.taglist{list-style:none;padding:0;margin:0 0 1em}ul.taglist li{padding:5px 0;border-bottom:1px solid var(--line)}ul.taglist em{color:var(--mut);font-style:normal;font-size:12px;margin-inline-start:8px}
 @media(max-width:760px){.layout{grid-template-columns:1fr}.sidebar{position:static;height:auto}.content{padding:28px 20px 70px}}`;
 
 // Search UI builds results with safe DOM methods (textContent), never innerHTML,
