@@ -16,7 +16,8 @@ import {
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const WIKI = join(ROOT, "wiki");
-const DIST = join(ROOT, "dist");
+// Output to docs/ so GitHub Pages can serve the wiki from main:/docs.
+const DIST = join(ROOT, "docs");
 
 async function walk(dir) {
   const out = [];

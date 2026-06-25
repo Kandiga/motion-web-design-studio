@@ -31,8 +31,8 @@ Before designing, search the wiki for the relevant pages:
 node engine/search.mjs "<what you're building, e.g. animated hero cursor spotlight>"
 ```
 It returns the top matching wiki pages + file paths. Open them, then design from them. Rebuild the
-browsable site / search index anytime with `npm run build` (output in `dist/`), browse with
-`npm run serve`.
+browsable site / search index anytime with `npm run build` (output in `docs/`, GitHub-Pages ready),
+browse with `npm run serve`.
 
 ## Core doctrine (summary — the wiki has the detail)
 - **Design systems, not isolated logos** — one visual grammar across type, surfaces, motion, media.

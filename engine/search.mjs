@@ -10,7 +10,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const INDEX = join(ROOT, "dist", "search-index.json");
+const INDEX = join(ROOT, "docs", "search-index.json");
 
 function buildIfNeeded() {
   if (!existsSync(INDEX)) {

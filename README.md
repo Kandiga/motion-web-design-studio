@@ -25,10 +25,10 @@ wiki/                    # the knowledge base (markdown, cross-linked with [[wik
   production/            # Seedance 2.0 video pipeline + per-style image prompt formulas
   inspirations/          # research log of the analyzed source videos
 engine/                  # the wiki engine (Node, zero dependencies)
-  build.mjs              # wiki/**/*.md → static site + search index + backlink graph (→ dist/)
+  build.mjs              # wiki/**/*.md → static site + search index + backlink graph (→ docs/)
   search.mjs             # CLI search the skill calls before producing work
   lib/markdown.mjs       # frontmatter + wikilink + compact Markdown→HTML renderer
-dist/                    # generated browsable wiki site (open index.html)
+docs/                    # generated browsable wiki site (open index.html)
 ```
 
 ## Use the wiki engine
@@ -36,7 +36,7 @@ dist/                    # generated browsable wiki site (open index.html)
 Requires Node ≥ 18. No `npm install` needed (zero dependencies).
 
 ```bash
-# Build the browsable site + search index into dist/
+# Build the browsable site + search index into docs/
 npm run build
 
 # Search the knowledge base from the CLI (this is what the skill calls)
@@ -46,7 +46,7 @@ node engine/search.mjs "animated hero cursor spotlight"
 npm run serve         # → http://localhost:4321
 ```
 
-The static site (`dist/`) has full-text search, a grouped sidebar, rendered `[[wikilinks]]`, and
+The static site (`docs/`) has full-text search, a grouped sidebar, rendered `[[wikilinks]]`, and
 **backlinks** ("Linked from") on every page — a real, self-contained wiki.
 
 ## The harmony loop (how the skill thinks)
