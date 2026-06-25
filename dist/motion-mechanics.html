@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Motion Mechanics (reusable recipes) · Motion Web Design Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%230c0f12'/%3E%3Cpath d='M14 5a9 9 0 1 0 0 18z' fill='%23e0ad66'/%3E%3Ccircle cx='14' cy='14' r='9' fill='none' stroke='%23e0ad66' stroke-width='1.4'/%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<a class="skip" href="#main">skip</a>
+<div class="layout">
+<aside class="sidebar">
+  <a class="brand" href="index.html">◑ Motion Web Design Studio</a>
+  <input id="q" class="search" type="search" placeholder="Search the wiki…" autocomplete="off"/>
+  <div id="results" class="results" hidden></div>
+  <nav class="nav"><div class="nav-group"><span class="nav-label">Home</span><a href="index.html">Motion Web Design Studio — Wiki Home</a></div><div class="nav-group"><span class="nav-label">Principles</span><a href="animated-hero-techniques.html">Animated Hero Techniques (AI-assisted build)</a><a href="focal-points-and-hierarchy.html">Focal Points & Hierarchy</a><a href="genre-defining-visual-language.html">Genre-Defining Visual Language</a><a href="identity-systems.html">Identity Systems (not isolated logos)</a><a href="layout-and-grids.html">Layout & Grids</a><a href="message-context-purpose.html">Message, Context & Purpose</a><a href="optical-illusion-and-big-idea.html">Optical Illusion & the "Big Idea</a><a href="repetition-and-rhythm.html">Repetition & Rhythm</a><a href="texture-and-materiality.html">Texture & Materiality</a><a href="visual-movement-and-structural-net.html">Visual Movement & the Structural Net</a><a href="white-space.html">White Space</a></div><div class="nav-group"><span class="nav-label">Directions</span><a href="design-directions-catalog.html">Design Directions Catalog (D1–D28)</a></div><div class="nav-group"><span class="nav-label">Motion</span><a href="motion-mechanics.html">Motion Mechanics (reusable recipes)</a></div><div class="nav-group"><span class="nav-label">Production</span><a href="image-prompt-formulas.html">Image Prompt Formulas (per design style)</a><a href="seedance-pipeline.html">Seedance 2.0 Video Pipeline</a></div><div class="nav-group"><span class="nav-label">Inspirations</span><a href="video-research.html">Video Research Log</a></div></nav>
+</aside>
+<main id="main" class="content" data-slug="motion-mechanics">
+  <h1>Motion Mechanics</h1>
+<p>Reusable, framework-agnostic motion recipes. <strong>All respect <code>prefers-reduced-motion</code></strong> and degrade on coarse pointers. Pair with a <a class="wikilink" href="design-directions-catalog.html">direction</a> and the principles.</p>
+<h2>Pointer &amp; hover</h2>
+<ol><li><strong>Pointer trail</strong> — 10–18 lerped dots in refs, rAF, fade/scale by index; off on reduced-motion + coarse pointer.</li><li><strong>Pointer tilt</strong> — map pointer offset → <code>rotateX/Y</code> (±6–10°) on a <code>preserve-3d</code> wrapper; lerp back on leave.</li><li><strong>Card hover lift + shine sweep</strong> — <code>translateY(-6px)</code> + inner <code>scale(1.04)</code> + diagonal highlight sweep.</li><li><strong>Border spotlight</strong> — pointer → CSS vars <code>--mx/--my</code>; radial-gradient lights a 1px border.</li><li><strong>Cursor spotlight reveal</strong> — canvas radial mask + <code>globalCompositeOperation='source-in'</code> to reveal a second image under the cursor.</li></ol>
+<h2>Scroll &amp; reveal</h2>
+<ol><li><strong>Bento/Fade-up reveal</strong> — <code>useInView(once)</code> → <code>opacity:0, y:28, scale:.96</code> → settle, staggered.</li><li><strong>Scroll parallax</strong> — <code>useScroll</code>+<code>useTransform</code>; background slow/up, foreground more/down → depth.</li><li><strong>Ghost wordmark parallax</strong> — oversized low-opacity wordmark translates slower than content.</li><li><strong>Ken Burns</strong> — slow <code>scale 1→1.08</code> + pan on a panoramic strip.</li><li><strong>Sticky stack</strong> — <code>position:sticky</code> cards overlap/scale by scroll progress.</li><li><strong>Sticky preview swap</strong> — sticky preview crossfades as the hovered/focused row changes (hover + keyboard).</li><li><strong>Scroll marquee</strong> — two rows translate opposite directions at different speeds; no horizontal overflow.</li></ol>
+<h2>Type &amp; SVG</h2>
+<ol><li><strong>WordsPullUp / BlurRise</strong> — per-word/line stagger entrances; serif-italic accent inside a sans line.</li><li><strong>SVG line-draw</strong> — animate <code>stroke-dashoffset</code> (connectors, charts, check/shield icons, jazz line art).</li><li><strong>Marquee</strong> — duplicate track, translate <code>-50%</code> linear loop; pause on hover.</li></ol>
+<h2>Stateful &amp; ambient</h2>
+<ol><li><strong>Stacked card carousel</strong> — active centered, neighbors <code>scale .9</code> + blur; autoplay + keyboard.</li><li><strong>Accordion height</strong> — animate measured height / grid-rows <code>0fr→1fr</code>; no layout shift; <code>aria-expanded</code>.</li><li><strong>Orbit</strong> — chips on a ring via <code>rotate(θ) translate(r) rotate(-θ)</code>; slow spin, counter-rotate to keep upright. (<a class="wikilink" href="animated-hero-techniques.html">animated-hero-techniques</a>)</li><li><strong>Command-palette typing loop</strong> — cycle queries, type/erase on a timer; blinking caret.</li><li><strong>In-view count-up</strong> — gate <code>AnimatedNumber</code> with <code>useInView(once)</code>; tabular-nums; reduced-motion → final value.</li><li><strong>Demo state machine</strong> — Play advances an ordered state list; append log rows, fill progress, recolor status chip.</li><li><strong>Mask wipe</strong> — image reveal via animated <code>clip-path</code>/mask (testimonial swaps, "look-again" reveals).</li></ol>
+<h2>3D hero (Three.js)</h2>
+<ul><li><strong>Fibonacci sphere distribution</strong> + <strong>billboarding</strong> + <strong>drag momentum</strong> + <strong>hover freeze</strong> +</li></ul>
+<p>staggered <strong>bloom-outward</strong> entrance. Full workflow: <a class="wikilink" href="animated-hero-techniques.html">animated-hero-techniques</a>.</p>
+<h2>Grain / texture overlay</h2>
+<ul><li>Low-opacity noise PNG/SVG with <code>mix-blend-mode: overlay/soft-light</code> to add <a class="wikilink" href="texture-and-materiality.html">material</a> feel.</li></ul>
+<h2>Discipline</h2>
+<ul><li>Easing default <code>cubic-bezier(.22,1,.36,1)</code>, entrances ~0.6–1s. Mutate refs, not React state, in rAF loops.</li><li>DPR-cap canvas at 2. Always wrap heavy motion in <code>@media (prefers-reduced-motion: reduce){ … }</code>.</li></ul>
+<h2>Connects to</h2>
+<p><a class="wikilink" href="design-directions-catalog.html">design-directions-catalog</a> · <a class="wikilink" href="animated-hero-techniques.html">animated-hero-techniques</a> · <a class="wikilink" href="seedance-pipeline.html">seedance-pipeline</a></p>
+  <section class="backlinks"><h3>Linked from</h3><a href="animated-hero-techniques.html">Animated Hero Techniques (AI-assisted build)</a><a href="design-directions-catalog.html">Design Directions Catalog (D1–D28)</a><a href="genre-defining-visual-language.html">Genre-Defining Visual Language</a><a href="identity-systems.html">Identity Systems (not isolated logos)</a><a href="message-context-purpose.html">Message, Context & Purpose</a><a href="index.html">Motion Web Design Studio — Wiki Home</a><a href="optical-illusion-and-big-idea.html">Optical Illusion & the "Big Idea</a><a href="repetition-and-rhythm.html">Repetition & Rhythm</a><a href="seedance-pipeline.html">Seedance 2.0 Video Pipeline</a><a href="texture-and-materiality.html">Texture & Materiality</a><a href="visual-movement-and-structural-net.html">Visual Movement & the Structural Net</a></section>
+</main>
+</div>
+<script src="search-index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

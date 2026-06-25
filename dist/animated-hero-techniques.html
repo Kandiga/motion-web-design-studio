@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Animated Hero Techniques (AI-assisted build) · Motion Web Design Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%230c0f12'/%3E%3Cpath d='M14 5a9 9 0 1 0 0 18z' fill='%23e0ad66'/%3E%3Ccircle cx='14' cy='14' r='9' fill='none' stroke='%23e0ad66' stroke-width='1.4'/%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<a class="skip" href="#main">skip</a>
+<div class="layout">
+<aside class="sidebar">
+  <a class="brand" href="index.html">◑ Motion Web Design Studio</a>
+  <input id="q" class="search" type="search" placeholder="Search the wiki…" autocomplete="off"/>
+  <div id="results" class="results" hidden></div>
+  <nav class="nav"><div class="nav-group"><span class="nav-label">Home</span><a href="index.html">Motion Web Design Studio — Wiki Home</a></div><div class="nav-group"><span class="nav-label">Principles</span><a href="animated-hero-techniques.html">Animated Hero Techniques (AI-assisted build)</a><a href="focal-points-and-hierarchy.html">Focal Points & Hierarchy</a><a href="genre-defining-visual-language.html">Genre-Defining Visual Language</a><a href="identity-systems.html">Identity Systems (not isolated logos)</a><a href="layout-and-grids.html">Layout & Grids</a><a href="message-context-purpose.html">Message, Context & Purpose</a><a href="optical-illusion-and-big-idea.html">Optical Illusion & the "Big Idea</a><a href="repetition-and-rhythm.html">Repetition & Rhythm</a><a href="texture-and-materiality.html">Texture & Materiality</a><a href="visual-movement-and-structural-net.html">Visual Movement & the Structural Net</a><a href="white-space.html">White Space</a></div><div class="nav-group"><span class="nav-label">Directions</span><a href="design-directions-catalog.html">Design Directions Catalog (D1–D28)</a></div><div class="nav-group"><span class="nav-label">Motion</span><a href="motion-mechanics.html">Motion Mechanics (reusable recipes)</a></div><div class="nav-group"><span class="nav-label">Production</span><a href="image-prompt-formulas.html">Image Prompt Formulas (per design style)</a><a href="seedance-pipeline.html">Seedance 2.0 Video Pipeline</a></div><div class="nav-group"><span class="nav-label">Inspirations</span><a href="video-research.html">Video Research Log</a></div></nav>
+</aside>
+<main id="main" class="content" data-slug="animated-hero-techniques">
+  <h1>Animated Hero Techniques</h1>
+<p>A proven workflow for building a premium animated hero (an invisible 3D sphere with orbiting portfolio cards) with an AI coding agent — directly applicable to our builds.</p>
+<h2>The signature effect</h2>
+<ul><li>An <strong>invisible 3D sphere</strong>; images/cards orbit a centered logo.</li><li><strong>Depth by size + opacity</strong>: larger/opaque = closer; smaller/faded = behind the logo.</li><li><strong>Drag</strong> the sphere → spins with <strong>momentum</strong>, then eases to slow idle rotation (~50s/loop).</li><li><strong>Hover</strong>: the card comes forward, freezes, gains opacity; on leave it returns to orbit.</li><li><strong>Click</strong>: transitions into a full project page.</li></ul>
+<h2>Technique notes</h2>
+<ul><li><strong>Fibonacci spiral distribution</strong> places points evenly on a sphere.</li><li><strong>Billboarding</strong> keeps cards always facing the viewer.</li><li>Entrance: <strong>staggered fade-in + bloom outward</strong> from center; gentle <strong>unsynced bobbing</strong>.</li></ul>
+<h2>Prompting / build structure (works with Claude Code)</h2>
+<ol><li>Prompt <strong>top-to-bottom</strong>: navigation → background → sphere → image placement → centered logo →</li></ol>
+<p>animations. Build the structure before the motion.</p>
+<ol><li>Stabilize the hero first; handle the <strong>click→project transition as a separate second pass</strong>.</li><li>Give <strong>pixel-precise feedback</strong> ("move 12px right", "nav hairline divider") — not "move up a bit".</li><li>Common fixes: images overlapping nav; logo must sit <em>inside</em> the sphere, not behind all images.</li></ol>
+<h2>Transition choreography (click → project)</h2>
+<p>Clicked image stays fixed → others + logo fade out → clicked image moves/resizes to one side → project text fades in element-by-element. (A staged <a class="wikilink" href="motion-mechanics.html">motion-mechanics</a> sequence.)</p>
+<h2>Mobile adaptation</h2>
+<p>Logo left + hamburger right; full-screen stacked menu; orbit becomes <strong>more vertical</strong>; allow controlled overflow so images stay large; project page goes vertical (image top, text below).</p>
+<h2>Cinematic room hero (toggle + spotlight) — second proven build</h2>
+<p>A different premium pattern (Claude + Higgsfield): a <strong>looping room video</strong> hero with a dark/lit state <strong>toggle</strong> and a <strong>cursor spotlight</strong> that reveals the lit room in "lights off" mode.</p>
+<ul><li><strong>Build on one consistent base image</strong>, editing it step-by-step (add lamp, dim to "lights off"),</li></ul>
+<p>rather than generating unrelated variations — keeps spatial continuity. Caveat: each AI edit re-renders the whole image and can slowly degrade fine details, so minimize round-trips.</p>
+<ul><li><strong>Cursor spotlight</strong>: heavily <strong>feathered</strong> edges (painterly, not a hard circle); <strong>slow-dim</strong></li></ul>
+<p>when the cursor leaves the window — an unprompted polish detail worth keeping (matches our Lithos idle-drift). See <a class="wikilink" href="motion-mechanics.html">motion-mechanics</a> "cursor spotlight reveal".</p>
+<ul><li><strong>Luxury loading transition</strong>: black screen showing only the wordmark + toggle, then fade in the</li></ul>
+<p>rest <strong>without the logo shifting</strong> — gives the video time to load and feels custom/premium.</p>
+<ul><li><strong>Figma sketch as a reference upload</strong> makes Claude match the intended layout far better than</li></ul>
+<p>text alone. Then replace static images with autoplay/muted/looping video once layout is stable.</p>
+<h2>Connects to</h2>
+<p><a class="wikilink" href="motion-mechanics.html">motion-mechanics</a> · <a class="wikilink" href="focal-points-and-hierarchy.html">focal-points-and-hierarchy</a> · <a class="wikilink" href="seedance-pipeline.html">seedance-pipeline</a> · <a class="wikilink" href="design-directions-catalog.html">design-directions-catalog</a> (D13 hero)</p>
+  <section class="backlinks"><h3>Linked from</h3><a href="motion-mechanics.html">Motion Mechanics (reusable recipes)</a><a href="index.html">Motion Web Design Studio — Wiki Home</a><a href="seedance-pipeline.html">Seedance 2.0 Video Pipeline</a><a href="video-research.html">Video Research Log</a></section>
+</main>
+</div>
+<script src="search-index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

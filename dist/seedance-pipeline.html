@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Seedance 2.0 Video Pipeline · Motion Web Design Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%230c0f12'/%3E%3Cpath d='M14 5a9 9 0 1 0 0 18z' fill='%23e0ad66'/%3E%3Ccircle cx='14' cy='14' r='9' fill='none' stroke='%23e0ad66' stroke-width='1.4'/%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<a class="skip" href="#main">skip</a>
+<div class="layout">
+<aside class="sidebar">
+  <a class="brand" href="index.html">◑ Motion Web Design Studio</a>
+  <input id="q" class="search" type="search" placeholder="Search the wiki…" autocomplete="off"/>
+  <div id="results" class="results" hidden></div>
+  <nav class="nav"><div class="nav-group"><span class="nav-label">Home</span><a href="index.html">Motion Web Design Studio — Wiki Home</a></div><div class="nav-group"><span class="nav-label">Principles</span><a href="animated-hero-techniques.html">Animated Hero Techniques (AI-assisted build)</a><a href="focal-points-and-hierarchy.html">Focal Points & Hierarchy</a><a href="genre-defining-visual-language.html">Genre-Defining Visual Language</a><a href="identity-systems.html">Identity Systems (not isolated logos)</a><a href="layout-and-grids.html">Layout & Grids</a><a href="message-context-purpose.html">Message, Context & Purpose</a><a href="optical-illusion-and-big-idea.html">Optical Illusion & the "Big Idea</a><a href="repetition-and-rhythm.html">Repetition & Rhythm</a><a href="texture-and-materiality.html">Texture & Materiality</a><a href="visual-movement-and-structural-net.html">Visual Movement & the Structural Net</a><a href="white-space.html">White Space</a></div><div class="nav-group"><span class="nav-label">Directions</span><a href="design-directions-catalog.html">Design Directions Catalog (D1–D28)</a></div><div class="nav-group"><span class="nav-label">Motion</span><a href="motion-mechanics.html">Motion Mechanics (reusable recipes)</a></div><div class="nav-group"><span class="nav-label">Production</span><a href="image-prompt-formulas.html">Image Prompt Formulas (per design style)</a><a href="seedance-pipeline.html">Seedance 2.0 Video Pipeline</a></div><div class="nav-group"><span class="nav-label">Inspirations</span><a href="video-research.html">Video Research Log</a></div></nav>
+</aside>
+<main id="main" class="content" data-slug="seedance-pipeline">
+  <h1>Seedance 2.0 Video Pipeline</h1>
+<p>How to produce cinematic <strong>video backgrounds</strong> for premium sites. Default model <code>seedance_2_0</code>, <code>mode:fast</code>, <code>720p</code>.</p>
+<h2>Policy &amp; credit discipline</h2>
+<ul><li>Default <code>seedance_2_0</code> · <code>mode:fast</code> · <code>720p</code> (switch to <code>mode:std</code> only for a flagship clip).</li><li>Aspect: 16:9 landing bg · 9:16 reel/mobile hero · 1:1 / 4:5 social.</li><li><strong>Two routes:</strong> the MCP <code>generate_video</code> tool, and the Higgsfield CLI. <strong>Both bill credits</strong> per</li></ul>
+<p>recorded reality; the "Enhanced Seedance 2.0 Fast (UNLIMITED)" tier is <strong>web-only</strong> and not exposed to automation.</p>
+<ul><li><strong>Always <code>get_cost</code> preflight + explicit per-clip approval</strong> before generating. Reference cost:</li></ul>
+<p>~28 credits @ 8s/720p/fast/16:9 (≈less at 6s).</p>
+<ul><li>Zero-credit route: generate on the Higgsfield website (unlimited) and hand the MP4 to integrate.</li></ul>
+<h2>Prompt formula (image-to-video)</h2>
+<p>Describe <strong>motion + light + atmosphere/particles + grade</strong>, keep it <strong>subtle</strong>, end with intent to <strong>preserve composition</strong>. For nature/forest scenes add "very minimal motion, trees almost still, only light and particles move."</p>
+<blockquote>"Subtle cinematic loop from this still: [particles] gently drift, [key light] softly flickers, faint haze, the tiniest natural movement, very slow camera push-in. Calm, premium, seamless loop, photorealistic — preserve the original composition, palette and lighting."</blockquote>
+<h2>Motion-language → clip (from <a class="wikilink" href="genre-defining-visual-language.html">genre-defining-visual-language</a>)</h2>
+<ul><li>Surreal/Hipgnosis: "impossible object, dreamlike concept, slow camera push."</li><li>Editorial/print (<a class="wikilink" href="identity-systems.html">identity-systems</a>): "printed posters, paper sheets, typography fragments,</li></ul>
+<p>calm gallery camera, soft museum light, tactile paper, white-space composition."</p>
+<ul><li>Material (<a class="wikilink" href="texture-and-materiality.html">texture-and-materiality</a>): "close-up paper texture, ink bleed, soft fibers, seamless."</li></ul>
+<h2>Seamless loop &amp; model right-sizing (from <a class="wikilink" href="animated-hero-techniques.html">animated-hero-techniques</a>)</h2>
+<ul><li><strong>Perfect loop trick</strong>: use the <strong>same reference image as both start frame and end frame</strong> so the</li></ul>
+<p>clip ends exactly where it begins — no visible cut.</p>
+<ul><li><strong>Right-size the model</strong>: when motion is truly minimal (static camera, only a fireplace/flame or</li></ul>
+<p>particles moving), a lighter/cheaper model (e.g. Higgsfield Cinema Studio 2.5) can beat an "overpowered" one — more control, lower cost. Keep <code>seedance_2_0</code> as the default; downgrade only for ultra-minimal motion, and never silently swap models without noting it.</p>
+<h2>In-app integration</h2>
+<p><code>&lt;video autoplay muted loop playsinline poster="&lt;dark-still&gt;"&gt;</code> + gradient scrim for text contrast + solid fallback background. <strong>Headlines stay live HTML</strong> — never bake text into the clip. Swap to a poster <code>&lt;img&gt;</code> under reduced-motion.</p>
+<h2>Connects to</h2>
+<p><a class="wikilink" href="image-prompt-formulas.html">image-prompt-formulas</a> · <a class="wikilink" href="design-directions-catalog.html">design-directions-catalog</a> · <a class="wikilink" href="motion-mechanics.html">motion-mechanics</a></p>
+  <section class="backlinks"><h3>Linked from</h3><a href="animated-hero-techniques.html">Animated Hero Techniques (AI-assisted build)</a><a href="design-directions-catalog.html">Design Directions Catalog (D1–D28)</a><a href="genre-defining-visual-language.html">Genre-Defining Visual Language</a><a href="image-prompt-formulas.html">Image Prompt Formulas (per design style)</a><a href="motion-mechanics.html">Motion Mechanics (reusable recipes)</a><a href="index.html">Motion Web Design Studio — Wiki Home</a><a href="texture-and-materiality.html">Texture & Materiality</a><a href="video-research.html">Video Research Log</a></section>
+</main>
+</div>
+<script src="search-index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

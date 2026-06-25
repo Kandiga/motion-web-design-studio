@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Texture & Materiality · Motion Web Design Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%230c0f12'/%3E%3Cpath d='M14 5a9 9 0 1 0 0 18z' fill='%23e0ad66'/%3E%3Ccircle cx='14' cy='14' r='9' fill='none' stroke='%23e0ad66' stroke-width='1.4'/%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<a class="skip" href="#main">skip</a>
+<div class="layout">
+<aside class="sidebar">
+  <a class="brand" href="index.html">◑ Motion Web Design Studio</a>
+  <input id="q" class="search" type="search" placeholder="Search the wiki…" autocomplete="off"/>
+  <div id="results" class="results" hidden></div>
+  <nav class="nav"><div class="nav-group"><span class="nav-label">Home</span><a href="index.html">Motion Web Design Studio — Wiki Home</a></div><div class="nav-group"><span class="nav-label">Principles</span><a href="animated-hero-techniques.html">Animated Hero Techniques (AI-assisted build)</a><a href="focal-points-and-hierarchy.html">Focal Points & Hierarchy</a><a href="genre-defining-visual-language.html">Genre-Defining Visual Language</a><a href="identity-systems.html">Identity Systems (not isolated logos)</a><a href="layout-and-grids.html">Layout & Grids</a><a href="message-context-purpose.html">Message, Context & Purpose</a><a href="optical-illusion-and-big-idea.html">Optical Illusion & the "Big Idea</a><a href="repetition-and-rhythm.html">Repetition & Rhythm</a><a href="texture-and-materiality.html">Texture & Materiality</a><a href="visual-movement-and-structural-net.html">Visual Movement & the Structural Net</a><a href="white-space.html">White Space</a></div><div class="nav-group"><span class="nav-label">Directions</span><a href="design-directions-catalog.html">Design Directions Catalog (D1–D28)</a></div><div class="nav-group"><span class="nav-label">Motion</span><a href="motion-mechanics.html">Motion Mechanics (reusable recipes)</a></div><div class="nav-group"><span class="nav-label">Production</span><a href="image-prompt-formulas.html">Image Prompt Formulas (per design style)</a><a href="seedance-pipeline.html">Seedance 2.0 Video Pipeline</a></div><div class="nav-group"><span class="nav-label">Inspirations</span><a href="video-research.html">Video Research Log</a></div></nav>
+</aside>
+<main id="main" class="content" data-slug="texture-and-materiality">
+  <h1>Texture &amp; Materiality</h1>
+<p>Premium often comes from <strong>material realism</strong>, not effects. Texture must be intentional, repeatable, and physical-feeling — not random PNG stacking.</p>
+<h2>Two components of texture</h2>
+<ul><li><strong>Micro detail</strong> — paper fibers, grain, speckles, fine surface noise.</li><li><strong>Macro detail</strong> — larger tonal/lighting variation, stains, broad shifts.</li></ul>
+<p>Generic "grain" feels digital because it lacks physical behavior (only micro, no macro logic).</p>
+<h2>The print-realism workflow (Photoshop)</h2>
+<ol><li>Use <strong>one or two neutral, near-50% gray</strong> textures. With <strong>Overlay / Hard Light</strong> they add</li></ol>
+<p>detail without shifting the base artwork.</p>
+<ol><li><strong>Levels</strong> — move the midtone slider toward center so the texture sits at ~50% gray (prevents</li></ol>
+<p>bright/dark blotches when blending). Black/white handles push texture into shadows or highlights.</p>
+<ol><li><strong>Frequency separation</strong> — isolate high-frequency <em>micro</em> texture from low-frequency <em>macro</em></li></ol>
+<p>tone; keep fine surface detail, drop distracting broad blotches (high-pass logic).</p>
+<ol><li><strong>Seamless patterns</strong> &gt; static PNGs — they tile perfectly, scale instantly: "100 textures in one."</li><li><strong>Ink-bleed</strong> smart filters to break perfect pixel edges: low Gaussian Blur → Crystallize (~3)</li></ol>
+<p>→ Motion Blur (low, ~45°) → Splatter → Unsharp Mask to recover crispness.</p>
+<h2>Translating to the web</h2>
+<ul><li>Paper/fiber texture as a <strong>subtle overlay layer</strong> (<code>mix-blend-mode: overlay</code>, low-opacity grain</li></ul>
+<p>PNG/SVG noise) over premium backgrounds — see <a class="wikilink" href="motion-mechanics.html">motion-mechanics</a> grain notes.</p>
+<ul><li>For AI media: prompt "close-up paper texture, ink bleed, seamless, soft fibers, tactile" — see</li></ul>
+<p><a class="wikilink" href="image-prompt-formulas.html">image-prompt-formulas</a>.</p>
+<h2>Connects to</h2>
+<p><a class="wikilink" href="identity-systems.html">identity-systems</a> · <a class="wikilink" href="image-prompt-formulas.html">image-prompt-formulas</a> · <a class="wikilink" href="seedance-pipeline.html">seedance-pipeline</a></p>
+  <section class="backlinks"><h3>Linked from</h3><a href="identity-systems.html">Identity Systems (not isolated logos)</a><a href="image-prompt-formulas.html">Image Prompt Formulas (per design style)</a><a href="motion-mechanics.html">Motion Mechanics (reusable recipes)</a><a href="index.html">Motion Web Design Studio — Wiki Home</a><a href="seedance-pipeline.html">Seedance 2.0 Video Pipeline</a><a href="video-research.html">Video Research Log</a></section>
+</main>
+</div>
+<script src="search-index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

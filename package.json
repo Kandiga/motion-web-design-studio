@@ -1,0 +1,14 @@
+{
+  "name": "motion-web-design-studio",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A mega-skill + wiki engine for directing and producing premium animated websites and graphic design.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node engine/build.mjs",
+    "search": "node engine/search.mjs",
+    "serve": "npm run build && node --experimental-default-type=module -e \"import('node:http').then(async http=>{const{readFile}=await import('node:fs/promises');const{join,extname}=await import('node:path');const T={'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json'};http.createServer(async(q,s)=>{let u=decodeURIComponent(q.url.split('?')[0]);if(u==='/')u='/index.html';try{const b=await readFile(join('dist',u));s.writeHead(200,{'content-type':T[extname(u)]||'text/plain'});s.end(b);}catch{s.writeHead(404);s.end('404');}}).listen(4321,()=>console.log('wiki → http://localhost:4321'));})\""
+  }
+}
